@@ -1,0 +1,414 @@
+/* ==========================================================================
+   SHARED EDITORIAL STORYTELLING STYLES (ABOUT US & ARTISAN)
+   ========================================================================== */
+
+.editorial-page-hero {
+  padding-top: calc(var(--nav-height) + clamp(3rem, 6vw, 5rem));
+  padding-bottom: clamp(3.5rem, 6vw, 5.5rem);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.page-hero-split {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.page-hero-copy h1 em {
+  font-style: italic;
+  color: var(--terracotta);
+  font-weight: 400;
+}
+
+.editorial-two-col {
+  display: grid;
+  grid-template-columns: 0.75fr 1.25fr;
+  gap: clamp(2rem, 5vw, 5rem);
+  align-items: start;
+}
+
+.sticky-label-col {
+  position: sticky;
+  top: calc(var(--nav-height) + 2rem);
+}
+
+.serif-dropcap {
+  font-family: var(--font-serif);
+  font-size: clamp(1.35rem, 2vw, 1.72rem);
+  line-height: 1.48;
+  color: var(--charcoal);
+}
+
+.serif-dropcap::first-letter {
+  float: left;
+  font-size: 3.9rem;
+  line-height: 0.85;
+  padding-right: 0.65rem;
+  padding-top: 0.15rem;
+  color: var(--terracotta);
+  font-weight: 600;
+}
+
+.full-bleed-interlude {
+  padding: 1rem 0;
+}
+
+.asym-story-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: clamp(2.5rem, 5.5vw, 5rem);
+  align-items: center;
+}
+
+/* Society Section */
+.society-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.society-archival-box {
+  margin-top: 2rem;
+  padding: 1.35rem 1.5rem;
+  background: rgba(242, 235, 221, 0.06);
+  border-left: 3px solid var(--beige);
+}
+
+.society-archival-box p {
+  margin-top: 0.4rem;
+  font-size: 0.88rem;
+  color: rgba(242, 235, 221, 0.82);
+  line-height: 1.6;
+}
+
+.society-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.society-stat-card {
+  padding: 1.85rem;
+  background: rgba(242, 235, 221, 0.06);
+  border: 1px solid rgba(242, 235, 221, 0.16);
+}
+
+.society-stat-card h3 {
+  font-size: 1.5rem;
+  color: var(--cream);
+  margin: 0.4rem 0 0.6rem;
+}
+
+.society-stat-card p {
+  font-size: 0.92rem;
+  color: rgba(242, 235, 221, 0.76);
+  line-height: 1.65;
+}
+
+/* Heritage Timeline */
+.heritage-timeline {
+  display: flex;
+  flex-direction: column;
+}
+
+.timeline-row {
+  display: grid;
+  grid-template-columns: 240px 48px 1fr;
+  gap: 1.5rem;
+  padding: 2.25rem 0;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.timeline-era {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.timeline-index {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--terracotta);
+}
+
+.timeline-era strong {
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+}
+
+.timeline-marker {
+  display: flex;
+  justify-content: center;
+  padding-top: 0.35rem;
+}
+
+.timeline-dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background-color: var(--terracotta);
+  box-shadow: 0 0 0 5px rgba(166, 79, 53, 0.14);
+}
+
+.timeline-body h3 {
+  font-size: 1.55rem;
+  margin-bottom: 0.55rem;
+}
+
+/* Mission & Vision */
+.mission-vision-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.mv-panel {
+  padding: clamp(2rem, 4vw, 3.25rem);
+  background-color: var(--cream-light);
+  border: 1px solid var(--border-subtle);
+}
+
+.mv-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background-color: var(--cream-warm);
+  color: var(--terracotta);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.25rem;
+}
+
+.cultural-callout {
+  margin-top: 1.5rem;
+  padding: 1.15rem 1.35rem;
+  background-color: var(--cream-light);
+  border-left: 3px solid var(--terracotta);
+  display: flex;
+  gap: 0.85rem;
+  align-items: flex-start;
+  font-size: 0.92rem;
+  color: var(--charcoal-muted);
+}
+
+/* Artisan Page Specific */
+.artisan-hero {
+  padding-top: calc(var(--nav-height) + clamp(3rem, 6vw, 4.75rem));
+  padding-bottom: clamp(3.5rem, 6vw, 5rem);
+}
+
+.artisan-hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.artisan-hero-copy h1 em {
+  font-style: italic;
+  color: var(--beige-light);
+  font-weight: 400;
+}
+
+.artisan-hero-lead {
+  margin-top: 1.35rem;
+  font-size: 1.12rem;
+  line-height: 1.72;
+  color: rgba(242, 235, 221, 0.82);
+  max-width: 600px;
+}
+
+.ethical-doc-banner {
+  margin-top: 2rem;
+  padding: 1rem 1.2rem;
+  background: rgba(242, 235, 221, 0.08);
+  border: 1px solid rgba(212, 188, 148, 0.3);
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: rgba(242, 235, 221, 0.88);
+}
+
+.ethical-doc-banner svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+  color: var(--beige-light);
+}
+
+.artisan-dossier-list {
+  display: flex;
+  flex-direction: column;
+  gap: clamp(2.75rem, 5vw, 4.25rem);
+}
+
+.artisan-dossier-card {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: clamp(2rem, 4.5vw, 4rem);
+  align-items: center;
+  padding: clamp(1.5rem, 3vw, 2.5rem);
+  background-color: var(--cream);
+  border: 1px solid var(--border-subtle);
+}
+
+.artisan-dossier-card.is-flipped {
+  grid-template-columns: 1.15fr 0.85fr;
+}
+
+.artisan-dossier-card.is-flipped .dossier-portrait {
+  order: 2;
+}
+
+.artisan-dossier-card.is-flipped .dossier-content {
+  order: 1;
+}
+
+.dossier-top-meta {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.dossier-role {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--terracotta);
+  margin-top: 0.35rem;
+}
+
+.dossier-spec-row {
+  margin-top: 1.25rem;
+  padding: 0.85rem 1rem;
+  background-color: var(--cream-light);
+  border-left: 2px solid var(--beige);
+}
+
+.dossier-spec-row p {
+  font-weight: 500;
+  font-size: 0.92rem;
+  margin-top: 0.2rem;
+}
+
+.dossier-quote-placeholder {
+  margin-top: 1.35rem;
+  padding: 1rem 1.2rem;
+  border: 1px dashed var(--border-strong);
+  background-color: rgba(242, 235, 221, 0.55);
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.08rem;
+  color: var(--charcoal-muted);
+}
+
+.skills-trio-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.75rem;
+}
+
+.skill-panel {
+  padding: 2.15rem 1.85rem;
+  background-color: var(--cream-light);
+  border: 1px solid var(--border-subtle);
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.skill-panel h3 {
+  font-size: 1.45rem;
+}
+
+.artisan-process-strip {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+}
+
+.artisan-process-card {
+  background-color: var(--cream-light);
+  border: 1px solid var(--border-subtle);
+}
+
+.artisan-process-card-body {
+  padding: 1.5rem 1.65rem 1.85rem;
+}
+
+.artisan-process-card-body h3 {
+  font-size: 1.45rem;
+  margin: 0.4rem 0 0.65rem;
+}
+
+.stories-archive-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: clamp(2.5rem, 5vw, 4.5rem);
+  align-items: center;
+}
+
+.oral-slot-list {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+.oral-slot {
+  padding: 1.35rem 1.5rem;
+  background-color: var(--cream);
+  border: 1px solid var(--border-subtle);
+}
+
+.oral-slot h4 {
+  font-size: 1.3rem;
+  margin: 0.55rem 0 0.35rem;
+}
+
+.oral-slot p {
+  font-size: 0.86rem;
+  color: var(--charcoal-subtle);
+}
+
+.appreciation-section {
+  padding: clamp(5rem, 8.5vw, 7rem) 0;
+  text-align: center;
+}
+
+@media (max-width: 920px) {
+  .page-hero-split,
+  .editorial-two-col,
+  .asym-story-row,
+  .society-grid,
+  .mission-vision-grid,
+  .artisan-hero-grid,
+  .artisan-dossier-card,
+  .artisan-dossier-card.is-flipped,
+  .skills-trio-grid,
+  .artisan-process-strip,
+  .stories-archive-grid {
+    grid-template-columns: 1fr;
+  }
+  .sticky-label-col {
+    position: static;
+  }
+  .artisan-dossier-card.is-flipped .dossier-portrait,
+  .artisan-dossier-card.is-flipped .dossier-content {
+    order: 0;
+  }
+  .timeline-row {
+    grid-template-columns: 1fr;
+    gap: 0.65rem;
+  }
+  .timeline-marker {
+    display: none;
+  }
+}
